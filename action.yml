@@ -1,0 +1,25 @@
+name: YARA.X Package Check
+description: Finds malicious and look-alike npm packages in your lockfile before they get installed
+author: YARA.X
+branding:
+  icon: package
+  color: green
+inputs:
+  lockfile:
+    description: Path to package-lock.json, pnpm-lock.yaml or yarn.lock. Found automatically in the repository root.
+    required: false
+  fail-on:
+    description: When to fail the job - "dangerous", "careful" (stricter) or "never"
+    default: dangerous
+  max-packages:
+    description: Most added or updated packages to download and read in one run
+    default: "40"
+  token:
+    description: Used only to read the previous version of the lockfile
+    default: ${{ github.token }}
+outputs:
+  flagged:
+    description: How many packages were flagged
+runs:
+  using: node24
+  main: dist/index.cjs

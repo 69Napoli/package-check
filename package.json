@@ -1,0 +1,23 @@
+{
+  "name": "package-check",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GitHub Action that finds malicious and look-alike npm packages in your lockfile before they get installed",
+  "license": "MIT",
+  "author": "YARA.X (https://www.yara-x.com)",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@10.33.2",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.cjs"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "esbuild": "0.25.12",
+    "typescript": "^5.9.3"
+  }
+}
