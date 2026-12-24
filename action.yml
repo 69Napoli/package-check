@@ -1,6 +1,6 @@
-name: YARA.X Package Check
+name: InfoSecKit Package Check
 description: Finds malicious and look-alike npm packages in your lockfile before they get installed
-author: YARA.X
+author: InfoSecKit
 branding:
   icon: package
   color: green

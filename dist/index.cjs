@@ -1313,7 +1313,7 @@ async function lockfileBefore(file) {
   if (!ref || /^0+$/.test(ref)) return null;
   const token = input("token", "");
   const res = await fetch(`${GITHUB_API_URL}/repos/${GITHUB_REPOSITORY}/contents/${file.split("/").map(encodeURIComponent).join("/")}?ref=${ref}`, {
-    headers: { Accept: "application/vnd.github.raw+json", "User-Agent": "yarax-package-check", ...token ? { Authorization: `Bearer ${token}` } : {} }
+    headers: { Accept: "application/vnd.github.raw+json", "User-Agent": "infoseckit-package-check", ...token ? { Authorization: `Bearer ${token}` } : {} }
   });
   if (res.status === 404) return null;
   if (!res.ok) throw new Error(`GitHub answered ${res.status} for the previous lockfile`);
@@ -1383,7 +1383,7 @@ async function main() {
     "",
     ...vulnerable.length ? [`${count(vulnerable.length)} with known vulnerabilities.`, ""] : [],
     ...unread.length ? ["Not read:", "", ...unread.map((u) => `- ${cell(u)}`), ""] : [],
-    "Checked with [YARA.X Package Analyzer](https://www.yara-x.com/package). A clean result means nothing suspicious was found, not a guarantee.",
+    "Checked with [InfoSecKit Package Analyzer](https://www.infoseckit.com/package). A clean result means nothing suspicious was found, not a guarantee.",
     ""
   ].join("\n");
   if (process.env.GITHUB_STEP_SUMMARY) import_node_fs.default.appendFileSync(process.env.GITHUB_STEP_SUMMARY, summary);

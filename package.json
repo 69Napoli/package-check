@@ -1,10 +1,10 @@
 {
   "name": "package-check",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "GitHub Action that finds malicious and look-alike npm packages in your lockfile before they get installed",
   "license": "MIT",
-  "author": "YARA.X (https://www.yara-x.com)",
+  "author": "InfoSecKit (https://www.infoseckit.com)",
   "type": "module",
   "engines": {
     "node": ">=22"

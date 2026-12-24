@@ -1,4 +1,4 @@
-# YARA.X Package Check
+# InfoSecKit Package Check
 
 A GitHub Action that checks the npm packages in your lockfile **before anyone installs them**.
 
@@ -51,7 +51,7 @@ We tested the rules on packages that were not used to write them:
 
 "Flagged" means "Be careful" or "Dangerous". With the default `fail-on: dangerous`, 47.2% of the malicious packages would have failed the job and the others would have shown a warning. Set `fail-on: careful` to fail on both.
 
-A clean result means nothing suspicious was found. It is not a guarantee. [How we measured it](https://www.yara-x.com/blog/testing-package-scanner-malicious-npm-pypi-vscode).
+A clean result means nothing suspicious was found. It is not a guarantee. [How we measured it](https://www.infoseckit.com/blog/testing-package-scanner-malicious-npm-pypi-vscode).
 
 ## What leaves your repository
 
@@ -59,7 +59,7 @@ Package names and versions are sent to [OSV](https://osv.dev) and the npm regist
 
 ## Check one package by hand
 
-The same engine runs in the browser at [yara-x.com/package](https://www.yara-x.com/package). It also reads PyPI packages and VS Code extensions.
+The same engine runs in the browser at [infoseckit.com/package](https://www.infoseckit.com/package). It also reads PyPI packages and VS Code extensions. InfoSecKit was called YARA.X until December 2026.
 
 ## Development
 
